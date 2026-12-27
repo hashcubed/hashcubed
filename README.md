@@ -11,5 +11,5 @@ Lacklustre "developer" with skills in prompting
 ## Interests
 
 - Linux
-- Technology
 - Networking
+- "Open Source"
