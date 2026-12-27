@@ -1,4 +1,5 @@
 # Hi, I'm hash 👋
+Lacklustre "developer" with skills in prompting
 
 
 ## What I'm Working On
