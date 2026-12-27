@@ -1,4 +1,4 @@
-# Hi, I'm "hash"
+# Hi
 Lacklustre "developer" with skills in prompting
 
 
