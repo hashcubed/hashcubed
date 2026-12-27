@@ -1,4 +1,4 @@
-# Hi, I'm hash 👋
+# Hi, I'm "hash"
 Lacklustre "developer" with skills in prompting
 
 
